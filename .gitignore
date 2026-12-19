@@ -27,3 +27,6 @@ pnpm-debug.log*
 # OS
 .DS_Store
 Thumbs.db
+
+# Written by auto-commit.sh on every run
+auto-commit.log
